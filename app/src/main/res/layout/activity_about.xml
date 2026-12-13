@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FDE8EC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- לוגו המכון -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="30dp"
+            app:cardElevation="6dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/app_logo" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- כותרת הדף -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="אודות המכון"
+            android:textColor="#5D2E3A"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="BeautyStyle"
+            android:textColor="#8E4A5A"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- כרטיס מידע -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="right"
+                android:lineSpacingExtra="6dp"
+                android:text="BeautyStyle הוא מכון יופי וטיפוח המעניק מגוון טיפולים אסתטיים במקום אחד, ביניהם עיצוב גבות, לק ג'ל וטיפולי פנים.\n\nהאפליקציה נבנתה כדי לאפשר ללקוחות המכון לצפות ברשימת הטיפולים והמחירים, לקבוע תורים בצורה נוחה ולנהל את התורים הקיימים שלהן."
+                android:textColor="#4A4A4A"
+                android:textSize="15sp" />
+
+            <!-- קו הפרדה -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="16dp"
+                android:background="#F5D0D8" />
+
+            <!-- פרטי התקשרות ושעות פעילות -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="right"
+                android:lineSpacingExtra="6dp"
+                android:text="כתובת: רחוב הרצל 25, ראשון לציון\nשעות פעילות: ימים א'-ה' 09:00–20:00, יום ו' 09:00–14:00\nטלפון ליצירת קשר: 050-1234567"
+                android:textColor="#5D2E3A"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- קרדיט -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="פותח על ידי נעם"
+            android:textColor="#8E4A5A"
+            android:textSize="13sp" />
+
+        <!-- כפתור חזרה -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnBackFromAbout"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/rounded_button"
+            android:text="חזרה למסך הבית"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
